@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+langchain-openai
+faiss-cpu
+pypdf
+python-dotenv
+python-multipart
+requests
+
+sentence-transformers
+streamlit
+langchain-community
+faiss-cpu
+ollama
+langchain-ollama
